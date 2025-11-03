@@ -2,9 +2,10 @@ streamlit
 pandas
 numpy
 scikit-learn
+matplotlib
 plotly
 requests
-geopy
 openrouteservice
-folium
-streamlit-folium
+seaborn
+joblib
+textblob
